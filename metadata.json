@@ -1,0 +1,6 @@
+{
+  "name": "Sarkari Form Photo & Signature Editor",
+  "description": "Resize passport photo with name and date (DOP) and clean signature to exact 20KB–50KB for SSC, UP Police, Railway, UPSSSC & IBPS forms. 100% free, browser-based & private.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

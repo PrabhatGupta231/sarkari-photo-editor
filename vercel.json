@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/passport-photo-maker",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/signature-cleaner",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sarkari-photo-editor.vercel.app/sitemap.xml
